@@ -11,10 +11,14 @@ Attack and power tests can target other units (just like NPC attack and damage r
 
 When a unit is diminished, the system will automatically roll a morale test for that unit. On a success, nothing happens. On a failure, the unit suffers 1 casualty. Additionally, the "Diminished" condition is added to the unit if it is in the combat tracker.
 
+Certain [[Effects]] can allow units to roll diminish tests with advantage or disadvantage, or automatically pass them no matter the roll result.
+
 ![diminishing units](https://i.imgur.com/ro2HoEV.gif)
 
 ## Rallying
 The simplest way to attempt to rally a unit is via the big Rally button on the unit sheet (only visible with the unit is not being edited). If the unit is placed on the combat tracker, you can only attempt to rally if the unit has the "Broken" status condition. Rallying will cause the unit to roll a morale test to rally. On a success, the unit loses its "broken" status and gains the "rallied" status. On a failure it loses its "broken" status and gains the "disbanded" status.
+
+Certain [[Effects]] can allow units to roll rally tests with advantage or disadvantage, or automatically pass them no matter the roll result.
 
 ![rallying](https://i.imgur.com/SniOVDK.gif)
 
