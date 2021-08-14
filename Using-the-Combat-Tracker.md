@@ -1,6 +1,16 @@
+## Best Practice for Officers Taking Turns
+
+The recommended method for an officer to take their turn is to leave the combat tracker's active on the officer while that officer activates all of their units. Then, when all of the units have activated, the player can click "Next Actor" to skip through all of their units' turns until the next officer goes.
+
+## Adding Units to Combat Tracker
+
 Unit can be added to the combat tracker exactly as PCs or NPCs are. The 'Offsenses' subsection of their combat tracker entry is replaced with unit stats and traits.
 
 ![adding unit to ct](https://i.imgur.com/1zC28Qb.gif)
+
+Units can also be added to an encounter, and then that encounter can be added to the combat tracker. This is useful for prepping large scale battles.
+
+![add encounter to ct](https://i.imgur.com/6j2xYID.gif)
 
 ## Assigning Units to Officers
 
