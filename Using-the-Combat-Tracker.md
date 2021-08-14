@@ -2,8 +2,8 @@ Unit can be added to the combat tracker exactly as PCs or NPCs are. The 'Offsens
 
 ![adding unit to ct](https://i.imgur.com/1zC28Qb.gif)
 
-## Rolling from the Combat Tracker
+## Assigning Units to Officers
 
-GMs have the ability to roll tests for units directly from the combat tracker. Traits that require rolls can be rolled from their line in the "Traits" list on the combat tracker. 
+You can quickly assign units to officers by dragging the unit link and dropping on the officer you want to assign the unit to. This sets the unit's initiative and faction to match the officer.
 
-![unit rolling from ct](https://i.imgur.com/3Dx9VnB.gif)
+![assigning units to officer](https://i.imgur.com/WNGRdV5.gif)
