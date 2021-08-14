@@ -18,3 +18,4 @@
 * [[Domains]]
   * [[Party Sheet]]
   * [[Domain Powers]]
+  * [[Using Power Dice]]
