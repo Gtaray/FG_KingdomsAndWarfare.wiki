@@ -15,6 +15,5 @@
   * [[Unit Conditions]]
 * [[Domains]]
   * [[Party Sheet]]
-* [[Martial Advantages]]
 * [[Combat Tracker]]
 * [[Effects]]
