@@ -4,6 +4,8 @@
   * [[Other Supported Extensions]]
 * [[Units]]
   * [[Unit Traits]]
+  * [[Martial Advantages as Traits]]
+  * [[Harrowing]]
 * [[Domains]]
   * [[Party Sheet]]
 * [[Martial Advantages]]
