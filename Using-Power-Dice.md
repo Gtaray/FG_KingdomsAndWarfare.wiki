@@ -12,6 +12,10 @@ Pulling multiple power dice adds them together. The example below, the Bronzebea
 
 You can reference a unit's power die effect value in any other effect using the shorthand "PDIE". When effect bonuses are calculated, the system will use reference the POWERDIE value any time PDIE is used. For example, the effect "ATK: PDIE" would grant an attack bonus equal to POWERDIE value. This also works for negatives. "ATK: -PDIE" will give an attack penalty equal to the POWERDIE value.
 
+NOTE: It is very important that you separate PDIE and other text with a comma. If you don't, the effects will not work! For the examples below, the first will NOT work, but the second will.
+
+Example: "DMG: PDIE poison" vs "DMG: PDIE, poison"
+
 ![using pdie](https://i.imgur.com/ULnW21V.gif)
 
 ## Multiplying POWERDIE 
