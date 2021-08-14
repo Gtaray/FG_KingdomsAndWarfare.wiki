@@ -12,5 +12,5 @@ The text within a unit trait function just as NPC actions do: you can hover over
   * Example for tokens: "adds a bleed token to a target unit. Each bleed token inflicts 2 casualties"
   * Example for advantage/disadvantage: "has advantage on attack tests", "has disadvantage on morale tests"
 
-![unit trait rolls](https://i.imgur.com/mzMo85H.gif)
+![unit trait rolls](https://i.imgur.com/SszYCPN.gif)
 
