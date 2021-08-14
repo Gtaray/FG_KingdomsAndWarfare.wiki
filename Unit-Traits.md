@@ -60,7 +60,7 @@ If the target of an attack test has the Harrowing trait, the attack is put on ho
 
 ![harrowing fail](https://i.imgur.com/j5Yt2ut.gif)
 
-### Failing a Harrowing Check
+### Succeeding on a Harrowing Check
 
 ![harrowing success](https://i.imgur.com/NZ1pE3l.gif)
 
