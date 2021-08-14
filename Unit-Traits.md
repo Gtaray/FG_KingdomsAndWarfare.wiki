@@ -1,4 +1,4 @@
-## Automatic Tracking of Unit Traits
+## [Automatic Tracking of Unit Traits](#unit-traits-tracking)
 Many unit traits are automatically tracked. This is done by matching the name of the trait on the unit sheet. This means that if your units have traits that match traits found in the book, they will automatically work.
 
 Automatic tracking is done almost exclusively through the use of effects (more details on the [[Effects]] page). When a unit is added the combat tracker, if its traits match names with any of those that are automatically tracked, then the appropriate effect is added to the unit on the combat tracker.
@@ -30,7 +30,7 @@ If a trait is added to a unit on the combat tracker via drag/drop, then that tra
 * Scourge of the Wild
 * Stalwart
 
-## Martial Advantages as Traits
+## [Martial Advantages as Traits](#unit-traits-martial-advantages)
 Many martial advantages grant blanket bonuses to units. These can be handled exactly like unit traits: They can be drag/dropped onto a unit to add it as a trait, and if a unit has as trait that matches the name of a martial advantage when it is added to the combat tracker, that martial advantage's effect is applied.
 
 If a martial advantage is added to a unit on the combat tracker via drag/drop, then that martial advantage's effect is automatically applied to the unit in the combat tracker. NOTE: You must add the martial advantage to the combat tracker entry, and NOT the unit's reference sheet. Units on the combat tracker (like NPCs) are unique from the unit reference. Martial advantages added to the reference unit will not update the combat tracker unit.
@@ -50,7 +50,7 @@ If a martial advantage is added to a unit on the combat tracker via drag/drop, t
 * Sorcerous Training
 * Righteous
 
-## Harrowing
+## [Harrowing](#unit-traits-harrowing)
 
 Harrowing is a unique trait that this extension handles automatically for you. Per the rules, a unit that attacks a harrowing unit must pass a morale test in order for the attack to continue. This extension handles that by looking for the "Harrowing" trait on units.
 
