@@ -42,7 +42,7 @@ Effect syntax is the same as used elsewhere in Fantasy Grounds:
 | Disoriented    |                                                                            |                                                                                                                         |
 | Misled         |                                                                            |                                                                                                                         |
 
-### Conditional Effects
+## Conditional Effects
 
 Some effects only work if either the active unit or their target meets some condition, for these, you can use the IF and IFT conditional effects.
 
@@ -62,7 +62,7 @@ Not only can IF and IFT test conditions (such as diminished, rallied, weakened, 
 * Unit ancestry - IFT: ANCESTRY(undead);
   * Options: human, dwarf, elf, orc, goblinoid, undead
 
-### Power Dice
+## Power Dice
 
 For effects relating to the use of Power Dice, see the page [[Using Power Dice]] for more details.
 
