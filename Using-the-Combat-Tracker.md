@@ -18,7 +18,7 @@ You can quickly assign units to officers by dragging the unit link and dropping 
 
 ![assigning units to officer](https://i.imgur.com/WNGRdV5.gif)
 
-## Showing/Hiding Units
+## Showing and Hiding Units
 
 A new banner icon has been added to the combat tracker. That icon toggles whether to show or hide all units owned by a particular officers, and is a great way to manage a combat tracker with dozens of units and officers. The exception to this is that if it is an officer's turn, their units are always visible, no matter what.
 
