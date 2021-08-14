@@ -12,6 +12,7 @@
   * [[Martial Advantages for NPCs]]
 * [[Warfare]]
   * [[Using the Combat Tracker]]
+  * [[Tracking Actions and Reactions]]
   * [[Unit Conditions]]
 * [[Domains]]
   * [[Party Sheet]]
