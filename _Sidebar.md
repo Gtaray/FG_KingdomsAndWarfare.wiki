@@ -15,6 +15,7 @@
   * [[Tracking Actions and Reactions]]
   * [[Unit Conditions]]
   * [[Effects]]
+  * [[Damage Tokens]]
 * [[Domains]]
   * [[Party Sheet]]
   * [[Domain Powers]]
