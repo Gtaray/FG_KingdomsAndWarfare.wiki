@@ -4,6 +4,7 @@
   * [[Other Supported Extensions]]
 * [[Units]]
   * [[Unit Traits]]
+  * [[Rolling from Unit Traits]]
   * [[Martial Advantages as Traits]]
   * [[Harrowing]]
 * [[Martial Advantages]]
