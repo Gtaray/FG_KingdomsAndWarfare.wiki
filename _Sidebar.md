@@ -8,4 +8,4 @@
   * [[Party Sheet]]
 * [[Martial Advantages]]
 * [[Combat Tracker]]
-* [Effects]]
+* [[Effects]]
