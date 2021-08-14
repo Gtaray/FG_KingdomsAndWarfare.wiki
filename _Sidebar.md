@@ -16,6 +16,7 @@
   * [[Unit Conditions]]
   * [[Effects]]
   * [[Damage Tokens]]
+* [[Battlemap]]
 * [[Domains]]
   * [[Party Sheet]]
   * [[Domain Powers]]
