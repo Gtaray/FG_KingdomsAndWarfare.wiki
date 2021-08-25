@@ -1,4 +1,4 @@
-The domain sheet has a place to track your domain's stats, defense score, defense levels, size, power pool, powers, features, officiers, and development points.
+The domain sheet has a place to track your domain's stats, defense score, defense levels, size, power pool, powers, features, officers, and development points.
 
 The domain sheet shown below is best used for NPC domains and enemy realms. For PC domains, see the [[Party Sheet]]
 
