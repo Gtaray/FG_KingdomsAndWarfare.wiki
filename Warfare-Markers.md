@@ -24,3 +24,6 @@ Selecting the Rank Marker Position icon will cycle it through the four options:
 * Ranks markers are to the left of the battlefield
 * Ranks markers are above the battlefield
 * Ranks markers are below the battlefield
+
+## Units Off the Battlefield
+The system only tracks rows with rank marker tokens, and only for a certain number of files (set in the image toolbar), and only in the direction denoted by the rank marker position icon. This means that units off the battlefield are not tracked for automatic rank collapsing.
