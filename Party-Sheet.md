@@ -6,6 +6,10 @@ This tab contains the skill, defenses, and development tracks for your domain. Y
 
 ![domain tab](https://i.imgur.com/0tAcuob.png)
 
+You can set the PC's domain stats and powers by dropping a domain onto the party sheet. This will copy all of the stats, development tracks, powers, and features to the party sheet.
+
+![Copying Domain to Party Sheet](https://i.imgur.com/jywLlTh.gif)
+
 ### Domain Titles
 
 Titles can be assigned to PCs on the domain tab, and drag/dropped onto the abilities tab of the PC sheet.
