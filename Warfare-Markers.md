@@ -12,10 +12,15 @@ Once you have set your warfare markers, you then drag those tokens onto your bat
 ![Placing warfare markers](https://i.imgur.com/y869Zof.gifv)
 
 ### Using Maps With Different Sizes and Orientations
-The extension supports maps of all shapes and sizes. If your map is oriented so that the ranks are vertical columns, and files are horizontal rows, the extension can handle that.
+The extension supports maps of all shapes and sizes. If your map is oriented so that the ranks are vertical columns, and files are horizontal rows, the extension can handle that. In the toolbar there is a new warfare markers button. When selected, two new options will appear on the toolbar. From right to left, these options are:
+
+* Rank marker position selector
+* Number of files on the battlefield
 
 ![Warfare Markers Toolbar](https://i.imgur.com/oHjeg7f.png)
 
 Selecting the Rank Marker Position icon will cycle it through the four options:
 * Ranks markers are to the right of the battlefield
 * Ranks markers are to the left of the battlefield
+* Ranks markers are above the battlefield
+* Ranks markers are below the battlefield
