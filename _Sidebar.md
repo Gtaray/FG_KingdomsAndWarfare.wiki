@@ -20,6 +20,7 @@
   * [[Warfare Markers]]
   * [[Tracking Exposed]]
   * [[Collapsing Ranks]]
+  * [[Fortifications]]
 * [[Domains]]
   * [[Party Sheet]]
   * [[Domain Powers]]
