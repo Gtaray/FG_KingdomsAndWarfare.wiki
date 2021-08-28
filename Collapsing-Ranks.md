@@ -2,4 +2,4 @@ Once you have set up [[Warfare Markers]] on your battlemap, the extension will a
 
 An example of this below:
 
-!(Collapsing Ranks)[https://i.imgur.com/d7866i3.gif]
+![Collapsing Ranks](https://i.imgur.com/d7866i3.gif)
