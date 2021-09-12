@@ -9,7 +9,7 @@ By default the tokens are set to generic letters (a-d, w-z, and o), but you can 
 ## Placing Markers
 Once you have set your warfare markers, you then drag those tokens onto your battlemap to mark your ranks. By default the rank markers need to be placed directly to the right of the battlefield. 
 
-![Placing warfare markers](https://i.imgur.com/y869Zof.gifv)
+![Placing warfare markers](https://i.imgur.com/y869Zof.gif)
 
 ### Using Maps With Different Sizes and Orientations
 The extension supports maps of all shapes and sizes. If your map is oriented so that the ranks are vertical columns, and files are horizontal rows, the extension can handle that. In the toolbar there is a new warfare markers button. When selected, two new options will appear on the toolbar. From right to left, these options are:
