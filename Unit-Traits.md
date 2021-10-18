@@ -4,29 +4,4 @@ Automatic tracking is done almost exclusively through the use of effects (more d
 
 ![martial advantage effects](https://i.imgur.com/Ao2gF6h.gif)
 
-If a trait is added to a unit on the combat tracker via drag/drop, then that trait's effect is automatically applied to the unit in the combat tracker. NOTE: You must add the trait to the combat tracker entry, and NOT the unit's reference sheet. Units on the combat tracker (like NPCs) are unique from the unit reference. Traits added to the reference unit will not update the combat tracker unit.
-
-![adding trait](https://i.imgur.com/pFHAUEE.gif)
-
-### Unit Traits that are Tracked Automatically
-* Adaptable
-* Arcadian
-* Armored Carapace
-* Big
-* Chaos Vulnerability
-* Cloud of Darkness
-* Damage Resistant
-* Dead
-* Dire Hyena Mounts
-* Draconic Ancestry
-* Dragonkin
-* Eternal
-* Fearless
-* Hard Hats
-* Holy
-* Harrowing
-* Magic Resistant
-* Regenerate
-* Resolute
-* Scourge of the Wild
-* Stalwart
+Traits can be added to units once they're on the battle tracker by dragging those traits to the unit sheet for the battle tracker entry, and NOT the unit's reference sheet. Units on the battle tracker (like NPCs) are unique from the unit reference. Traits added to the reference unit will not update the combat tracker unit.
