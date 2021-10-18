@@ -1,6 +1,8 @@
-Many unit traits are automatically tracked. This is done by matching the name of the trait on the unit sheet. This means that if your units have traits that match traits found in the book, they will automatically work.
+Automatic tracking is done almost exclusively through the use of effects (more details on the [[Effects]] page). Unit traits and martial advantages both have an "Effects" tab where you can specify the effects for that particular trait. When that trait or martial advantage is added to a unit, any effects from the trait or martial advantage are copied to the new "Effects" tab of the unit sheet. When a unit is added to the battle tracker, all effect's in that unit's effect list are applied to the unit on the combat tracker.
 
-Automatic tracking is done almost exclusively through the use of effects (more details on the [[Effects]] page). When a unit is added the combat tracker, if its traits match names with any of those that are automatically tracked, then the appropriate effect is added to the unit on the combat tracker.
+![unit trait effects](https://i.imgur.com/aCcnWMw.gif)
+
+![martial advantage effects](https://i.imgur.com/Ao2gF6h.gif)
 
 If a trait is added to a unit on the combat tracker via drag/drop, then that trait's effect is automatically applied to the unit in the combat tracker. NOTE: You must add the trait to the combat tracker entry, and NOT the unit's reference sheet. Units on the combat tracker (like NPCs) are unique from the unit reference. Traits added to the reference unit will not update the combat tracker unit.
 
