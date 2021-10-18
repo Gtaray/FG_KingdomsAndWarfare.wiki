@@ -2,6 +2,10 @@ Martial advantages can be added to PCs by drag/dropping the martial advantage on
 
 ![add martial advantage to pc](https://i.imgur.com/5qrtaBz.gif)
 
+Martial advantages have an "Actions" tab that contains the default actions for that martial advantage. These actions are automatically added to PCs with the martial advantage.
+
+![add martial advantage with actions](https://i.imgur.com/ksbmBzE.gif)
+
 ## Setting the Domain Size for a PC
 
 Some martial advantages reference your PC's domain size. You can set this in the Group Properties for your Martial Advantages group on the Actions tab.
