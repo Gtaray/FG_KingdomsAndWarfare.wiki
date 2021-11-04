@@ -4,7 +4,7 @@ Currently four types of tokens are supported: Acid, Bleed, Fire, and Poison. The
 
 It is important that the effect's duration be set to the number of tokens applied (duration of 1 for 1 token, duration of 2 for 2 tokens, etc.), and the effect's initiative to adjust on should match the unit's. Below is an example of how automatic token damage works.
 
-![ongoing token damage](https://i.imgur.com/QD3ryyL.gif)
+![ongoing token damage](https://i.imgur.com/QD3ryyL.mp4)
 
 ## Multiple Damage Per Token
 
