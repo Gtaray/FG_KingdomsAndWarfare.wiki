@@ -13,6 +13,7 @@
 * [[Battle Tracker]]
   * [[Accessing the Battle Tracker]]
   * [[Adding and Managing Units on the Battle Tracker]]
+  * [[Taking Your Turn]]
   * [[Selecting and Targeting from the Battle Tracker]]
   * [[Rolling from the Battle Tracker]]
   * [[Tracking Actions and Reactions]]
