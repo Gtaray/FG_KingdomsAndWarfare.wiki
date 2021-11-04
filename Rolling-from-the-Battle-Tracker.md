@@ -1,4 +1,4 @@
-## Targeting with Attack and Power Tests
+## Attack and Power Tests
 Attack and power tests can target other units (just like NPC attack and damage rolls can). The simplest way to do this is to drag the die from the attack or power field and drop it on the token you want to target. Doing so will cause the roll to compare to the target's defense or toughness, and if the roll is a success, the target is dealt the correct damage automatically.
 
 ![unit targeting](https://i.imgur.com/Vg6vLR8.gif)
