@@ -1,3 +1,5 @@
+## Rolling from Traits on the unit sheet
+
 The text within a unit trait function just as NPC actions do: you can hover over relevant text within the trait to highlight anything that can be rolled (either for the unit or a target). Currently unit traits will parse for: 
 
 * Tests - If these are rolled with no target, then the unit with the trait makes the roll. If the roll was dropped onto an enemy unit, the enemy unit rolls the test instead.
@@ -14,3 +16,8 @@ The text within a unit trait function just as NPC actions do: you can hover over
 
 ![unit trait rolls](https://i.imgur.com/SszYCPN.gif)
 
+## Rolling from Traits on the Battle Tracker
+
+When a unit is selected on the battle tracker, the traits list highlights any rolls or effects for a particular trait. These can be selected and dragged onto a target to apply, as shown below.
+
+![rolling from traits on the battle tracker](https://i.imgur.com/ZSSXlya.gif)
