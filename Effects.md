@@ -43,6 +43,7 @@ Effect syntax is the same as used elsewhere in Fantasy Grounds:
 | Disorganized   |                                                                            |                                                                                                                         |
 | Disoriented    |                                                                            |                                                                                                                         |
 | Misled         |                                                                            |                                                                                                                         |
+| Snared         |                                                                            |                                                                                                                         |
 
 ## Conditional Effects
 
