@@ -16,6 +16,7 @@
   * [[Selecting and Targeting from the Battle Tracker]]
   * [[Rolling from the Battle Tracker]]
   * [[Tracking Actions and Reactions]]
+  * [[Color-Coded Commanders]]
   * [[Unit Conditions]]
   * [[Effects]]
   * [[Damage Tokens]]
