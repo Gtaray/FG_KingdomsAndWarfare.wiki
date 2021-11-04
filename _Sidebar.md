@@ -10,7 +10,7 @@
 * [[Martial Advantages]]
   * [[Martial Advantages for PCs]]
   * [[Martial Advantages for NPCs]]
-* [[Using the Battle Tracker]]
+* [[Battle Tracker]]
 * [[Using the Combat Tracker]]
   * [[Rolling From the Combat Tracker]]
   * [[Tracking Actions and Reactions]]
