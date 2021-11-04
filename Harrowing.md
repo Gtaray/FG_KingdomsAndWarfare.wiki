@@ -6,9 +6,9 @@ Certain [[Effects]] can allow units to roll harrowing tests with advantage or di
 
 ### Failing a Harrowing Check
 
-![harrowing fail](https://i.imgur.com/j5Yt2ut.gif)
+![harrowing fail](https://i.imgur.com/wOH7Q1X.gif)
 
 ### Passing a Harrowing Check
 
-![harrowing success](https://i.imgur.com/NZ1pE3l.gif)
+![harrowing success](https://i.imgur.com/GEQiGJf.gif)
 
